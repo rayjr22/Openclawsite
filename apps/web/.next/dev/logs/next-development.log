@@ -1,0 +1,5 @@
+[00:26:03.125] Server  ERROR   Error: ENOENT: no such file or directory, scandir '/Users/raysmacmini/sdmain/my-app/my-product/apps/web/app'
+[00:26:03.127] Server  ERROR   ⨯ "unhandledRejection:" Error: ENOENT: no such file or directory, scandir '/Users/raysmacmini/sdmain/my-app/my-product/apps/web/app'
+[00:26:03.128] Server  ERROR   ⨯ "unhandledRejection: " Error: ENOENT: no such file or directory, scandir '/Users/raysmacmini/sdmain/my-app/my-product/apps/web/app'
+[00:26:03.162] Server  ERROR   ⨯ PageNotFoundError: Cannot find module for page: route not found /_not-found/page
+[00:26:06.164] Server  LOG     ○ Compiling /_error ...
